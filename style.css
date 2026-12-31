@@ -1,0 +1,72 @@
+:root {
+  --ink: #1E293B; --muted: #64748B; --line: #E2E8F0;
+  --accent: #7C3AED; --accent-soft: rgba(124, 58, 237, .08);
+  --bg: #FAFAFC; --card: #FFFFFF; --green: #16A34A;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Pretendard", "Noto Sans KR", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink); background: var(--bg); line-height: 1.65;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+header.site {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 0; border-bottom: 1px solid var(--line);
+}
+.brand { font-weight: 800; font-size: 17px; letter-spacing: -.01em; }
+.brand span { color: var(--accent); }
+nav.top a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 18px; }
+nav.top a:hover { color: var(--ink); }
+.hero { text-align: center; padding: 72px 0 48px; }
+.hero h1 { font-size: clamp(30px, 6vw, 44px); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+.hero p.sub { color: var(--muted); font-size: 17px; max-width: 560px; margin: 16px auto 0; }
+.badge {
+  display: inline-block; background: var(--accent-soft); color: var(--accent);
+  font-size: 12.5px; font-weight: 700; padding: 5px 12px; border-radius: 99px; margin-bottom: 18px;
+}
+.cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
+.btn {
+  display: inline-block; padding: 13px 26px; border-radius: 12px; font-weight: 700;
+  font-size: 15px; text-decoration: none; transition: transform .18s ease, box-shadow .18s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn.primary { background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(124,58,237,.25); }
+.btn.ghost { border: 1px solid var(--line); color: var(--ink); background: #fff; }
+section { padding: 40px 0; }
+h2 { font-size: 24px; font-weight: 800; letter-spacing: -.01em; margin-bottom: 18px; }
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.feat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+.feat b { display: block; margin-bottom: 6px; font-size: 15.5px; }
+.feat p { color: var(--muted); font-size: 14px; }
+.pricing {
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+  max-width: 420px; margin: 0 auto; padding: 28px; text-align: center;
+  box-shadow: 0 12px 32px rgba(30,30,60,.07);
+}
+.price { font-size: 40px; font-weight: 800; letter-spacing: -.02em; }
+.price small { font-size: 15px; color: var(--muted); font-weight: 600; }
+.pricing ul { list-style: none; margin: 18px 0 22px; color: var(--muted); font-size: 14.5px; }
+.pricing li { padding: 5px 0; }
+.pricing .note { font-size: 12.5px; color: var(--muted); margin-top: 12px; }
+.notice {
+  background: #FFFBEB; border: 1px solid #FDE68A; color: #92400E;
+  border-radius: 12px; padding: 12px 16px; font-size: 13.5px; margin-top: 26px;
+}
+footer.site {
+  border-top: 1px solid var(--line); margin-top: 40px; padding: 26px 0 40px;
+  color: var(--muted); font-size: 13px;
+}
+footer.site .biz { margin-top: 10px; line-height: 1.8; }
+footer.site a { color: var(--muted); margin-right: 14px; }
+.doc h1 { font-size: 28px; font-weight: 800; letter-spacing: -.01em; margin: 36px 0 6px; }
+.doc .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 30px; }
+.doc h2 { font-size: 19px; margin-top: 34px; }
+.doc p, .doc li { font-size: 14.5px; color: #334155; }
+.doc ul { padding-left: 22px; margin: 10px 0; }
+.doc table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 13.5px; }
+.doc th, .doc td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.doc th { background: var(--accent-soft); font-weight: 700; }
+.ph { background: #FEF3C7; border-bottom: 1px dashed #D97706; padding: 0 3px; border-radius: 3px; }
+.ph::before { content: "["; color: #B45309; }
+.ph::after { content: "]"; color: #B45309; }
+@media (max-width: 560px) { .hero { padding: 48px 0 32px; } }

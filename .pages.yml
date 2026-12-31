@@ -1,0 +1,13 @@
+# Pages CMS configuration (pagescms.org) — Git-based CMS for this site.
+# Login at pagescms.org with GitHub → open this repo → edit content.
+# Every save = a commit to this repo = Cloudflare Pages redeploys automatically.
+media: uploads
+content:
+  - name: site-pages
+    label: Site pages
+    type: file
+    location: .
+    fields:
+      - { name: body, label: HTML, type: code, language: html, options: { height: 480 } }
+    view:
+      primary: name
